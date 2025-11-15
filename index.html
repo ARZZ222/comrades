@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Detailing Studio - Professional Auto Detailing Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="IMG_20251022_120922.jpg" alt="Comrades Carspa Logo" class="logo-img">
+                Comrades Carspa
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Car Detailing Studio</h1>
+            <p>Transform your vehicle with our premium detailing services. Professional care for every car enthusiast.</p>
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>At Car Detailing Studio, we are passionate about making your vehicle look its absolute best. With years of experience in the industry, our team of skilled professionals uses state-of-the-art techniques and high-quality products to deliver exceptional results.</p>
+                <p>We believe that every car deserves to shine, and we're committed to providing top-notch detailing services that protect and enhance your investment.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Car detailing in progress">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Teflon Coating" class="service-img">
+                <h3>Teflon Coating</h3>
+                <ul>
+                    <li>Provides long-lasting protection against environmental contaminants</li>
+                    <li>Enhances water repellency for easier cleaning</li>
+                    <li>Reduces the adhesion of dirt, dust, and grime</li>
+                    <li>Improves gloss and shine for a showroom finish</li>
+                    <li>Durable coating that withstands regular washing</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Ceramic Coating" class="service-img">
+                <h3>Ceramic Coating</h3>
+                <ul>
+                    <li>Advanced nanotechnology for superior protection</li>
+                    <li>Resists UV rays, oxidation, and chemical stains</li>
+                    <li>Extreme hydrophobicity for self-cleaning effect</li>
+                    <li>Long-lasting durability (up to 2 years)</li>
+                    <li>Enhances paint depth and gloss</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Graphene Coating" class="service-img">
+                <h3>Graphene Coating</h3>
+                <ul>
+                    <li>Cutting-edge graphene technology for unmatched strength</li>
+                    <li>Superior resistance to scratches and abrasions</li>
+                    <li>Excellent thermal and chemical stability</li>
+                    <li>Ultra-hydrophobic properties for water beading</li>
+                    <li>Long-term protection with minimal maintenance</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Paint Protection Film" class="service-img">
+                <h3>Paint Protection Film (PPF)</h3>
+                <ul>
+                    <li>Transparent film that protects against rock chips and scratches</li>
+                    <li>Self-healing properties to repair minor damage</li>
+                    <li>UV protection to prevent paint fading</li>
+                    <li>High gloss finish that enhances appearance</li>
+                    <li>Removable without damaging the original paint</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2>Book Your Detailing Service</h2>
+            <p>Fill out the form below and we'll get back to you via WhatsApp to schedule your appointment.</p>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+                <div class="form-group">
+                    <label for="car-name">Car Name/Model:</label>
+                    <input type="text" id="car-name" name="car-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Select Service:</label>
+                    <select id="service" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option value="Teflon Coating">Teflon Coating</option>
+                        <option value="Ceramic Coating">Ceramic Coating</option>
+                        <option value="Graphene Coating">Graphene Coating</option>
+                        <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Book Now via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Car Detailing Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
